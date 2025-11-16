@@ -6,10 +6,10 @@ public class Order {
     private int quantity;
     private double unitPrice;
 
-    public Order(int id, String productName, int quantily, double unitPrice) {
+    public Order(int id, String productName, int quantity, double unitPrice) {
         this.id = id;
         this.productName = productName;
-        this.quantity = quantily;
+        this.quantity = quantity;
         this.unitPrice = unitPrice;
     }
 
@@ -21,7 +21,7 @@ public class Order {
         return productName;
     }
 
-    public int getQuantily() {
+    public int getQuantity() {
         return quantity;
     }
 
@@ -36,7 +36,7 @@ public class Order {
     @Override
     public String toString() {
         return "Order" + "id- " + id + " productName- '" + productName + '\'' +
-                " quantily- " + quantity +
+                " quantity- " + quantity +
                 " unitPrice- " + unitPrice;
     }
 }
