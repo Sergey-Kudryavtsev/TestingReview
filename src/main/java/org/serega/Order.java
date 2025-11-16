@@ -1,0 +1,42 @@
+package org.serega;
+
+public class Order {
+    private int id;
+    private String productName;
+    private int quantity;
+    private double unitPrice;
+
+    public Order(int id, String productName, int quantily, double unitPrice) {
+        this.id = id;
+        this.productName = productName;
+        this.quantity = quantily;
+        this.unitPrice = unitPrice;
+    }
+
+    public int getId() {
+        return id;
+    }
+
+    public String getProductName() {
+        return productName;
+    }
+
+    public int getQuantily() {
+        return quantity;
+    }
+
+    public double getUnitPrice() {
+        return unitPrice;
+    }
+
+    public double getTotalPrice() {
+        return quantity * unitPrice;
+    }
+
+    @Override
+    public String toString() {
+        return "Order" + "id- " + id + " productName- '" + productName + '\'' +
+                " quantily- " + quantity +
+                " unitPrice- " + unitPrice;
+    }
+}
