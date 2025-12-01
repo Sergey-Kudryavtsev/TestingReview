@@ -12,9 +12,9 @@ public class OrderService {
     public String processOrder(Order order){
         try {
             int saveId = orderRepo.saveOrder(order);
-            return "Заказ успешно обработан с ID" + saveId;
+            return "Order processed successfully with ID:" + saveId;
         }catch (Exception e) {
-            return "Сбой в обработке заказа";
+            return "Order processing failed";
         }
     }
 
@@ -23,7 +23,7 @@ public class OrderService {
         if (optionalOrder.isPresent()){
             return optionalOrder.get().getTotalPrice();
         }else {
-            throw  new IllegalArgumentException("Заказ не найден");
+            throw  new IllegalArgumentException("No such order found");
         }
     }
 }
